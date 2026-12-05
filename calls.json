@@ -1,0 +1,194 @@
+{
+ "updated_at": "2026-12-06T08:43:45+10:00",
+ "label": "Rehearsal",
+ "record": {
+  "scored": 2,
+  "hits": 2,
+  "misses": 0,
+  "avg_margin_error": 3.6,
+  "market_wins": 1,
+  "market_losses": 1
+ },
+ "calls": [
+  {
+   "game_id": "0022601202",
+   "tip_aest": "2026-12-05T10:00:00+10:00",
+   "away": "PHI",
+   "home": "ATL",
+   "round": "NBA Cup group stage",
+   "model": "pregame-v2",
+   "pick": "ATL",
+   "win_pct": 62.3,
+   "margin": 3.5,
+   "locked_at_aest": "2026-12-05T08:53:34+10:00",
+   "minutes_before_tip": 66,
+   "commit": "bbcc305fd6f13e98d87c433ab309e7f6c2ce58d5",
+   "receipt": "2026-12-05T003237Z.json",
+   "pushed_at_utc": "2026-12-04T22:53:38Z",
+   "final_away": 98,
+   "final_home": 107,
+   "result": "hit",
+   "margin_error": 5.52,
+   "market_side": "PHI",
+   "crowd_lean": null,
+   "shadow": null,
+   "with_without": []
+  },
+  {
+   "game_id": "0022601203",
+   "tip_aest": "2026-12-05T12:30:00+10:00",
+   "away": "SAS",
+   "home": "DAL",
+   "round": "NBA Cup group stage",
+   "model": "pregame-v2",
+   "pick": "SAS",
+   "win_pct": 65.6,
+   "margin": 5.3,
+   "locked_at_aest": "2026-12-05T11:24:46+10:00",
+   "minutes_before_tip": 65,
+   "commit": "fb565c3208386a2301182f60e8c74e980251c49f",
+   "receipt": "2026-12-05T012451Z.json",
+   "pushed_at_utc": "2026-12-05T01:24:48Z",
+   "final_away": 129,
+   "final_home": 122,
+   "result": "hit",
+   "margin_error": 1.69,
+   "market_side": "SAS",
+   "crowd_lean": null,
+   "shadow": null,
+   "with_without": []
+  }
+ ],
+ "upcoming": [
+  {
+   "game_id": "0022601201",
+   "tip_aest": "2026-12-06T10:30:00+10:00",
+   "away": "BOS",
+   "home": "DET",
+   "round": "Regular season",
+   "model": null,
+   "pick": null,
+   "win_pct": null
+  },
+  {
+   "game_id": "0022601204",
+   "tip_aest": "2026-12-06T13:00:00+10:00",
+   "away": "MEM",
+   "home": "POR",
+   "round": "Regular season",
+   "model": null,
+   "pick": null,
+   "win_pct": null
+  },
+  {
+   "game_id": "0022601205",
+   "tip_aest": "2026-12-07T06:30:00+10:00",
+   "away": "PHX",
+   "home": "HOU",
+   "round": "Regular season",
+   "model": null,
+   "pick": null,
+   "win_pct": null
+  },
+  {
+   "game_id": "0022601206",
+   "tip_aest": "2026-12-07T08:00:00+10:00",
+   "away": "MIL",
+   "home": "UTA",
+   "round": "Regular season",
+   "model": null,
+   "pick": null,
+   "win_pct": null
+  },
+  {
+   "game_id": "0022601207",
+   "tip_aest": "2026-12-07T09:00:00+10:00",
+   "away": "ORL",
+   "home": "CLE",
+   "round": "Regular season",
+   "model": null,
+   "pick": null,
+   "win_pct": null
+  },
+  {
+   "game_id": "0022601208",
+   "tip_aest": "2026-12-07T09:00:00+10:00",
+   "away": "WAS",
+   "home": "NYK",
+   "round": "Regular season",
+   "model": null,
+   "pick": null,
+   "win_pct": null
+  },
+  {
+   "game_id": "0022601209",
+   "tip_aest": "2026-12-07T10:00:00+10:00",
+   "away": "LAC",
+   "home": "MIN",
+   "round": "Regular season",
+   "model": null,
+   "pick": null,
+   "win_pct": null
+  },
+  {
+   "game_id": "0022601210",
+   "tip_aest": "2026-12-07T10:00:00+10:00",
+   "away": "LAL",
+   "home": "OKC",
+   "round": "Regular season",
+   "model": null,
+   "pick": null,
+   "win_pct": null
+  },
+  {
+   "game_id": "0022601211",
+   "tip_aest": "2026-12-07T12:00:00+10:00",
+   "away": "SAC",
+   "home": "DEN",
+   "round": "Regular season",
+   "model": null,
+   "pick": null,
+   "win_pct": null
+  },
+  {
+   "game_id": "0022601212",
+   "tip_aest": "2026-12-08T10:00:00+10:00",
+   "away": "MIA",
+   "home": "IND",
+   "round": "Regular season",
+   "model": null,
+   "pick": null,
+   "win_pct": null
+  },
+  {
+   "game_id": "0022601213",
+   "tip_aest": "2026-12-08T10:30:00+10:00",
+   "away": "CHA",
+   "home": "TOR",
+   "round": "Regular season",
+   "model": null,
+   "pick": null,
+   "win_pct": null
+  },
+  {
+   "game_id": "0022601214",
+   "tip_aest": "2026-12-08T11:00:00+10:00",
+   "away": "BKN",
+   "home": "CHI",
+   "round": "Regular season",
+   "model": null,
+   "pick": null,
+   "win_pct": null
+  },
+  {
+   "game_id": "0022601215",
+   "tip_aest": "2026-12-08T11:00:00+10:00",
+   "away": "GSW",
+   "home": "NOP",
+   "round": "Regular season",
+   "model": null,
+   "pick": null,
+   "win_pct": null
+  }
+ ]
+}
