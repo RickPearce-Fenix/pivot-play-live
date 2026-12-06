@@ -6,7 +6,8 @@
 
 - Every call is locked by a commit in the engine repository at least 60 minutes before tip-off. `commit`, `locked_at_aest` and `pushed_at_utc` record when.
 - `result` is settled only once the game is final. Misses stay on the record.
-- `margin` is the expected winning margin of the picked side.
+- `margin` is the projected margin from the picked side's view. The pick follows the win chance. In a near coin-flip the margin can point the other way, and it is then negative: a pick of MIL with a margin of -2.6 reads "projected margin: the other team by 2.6".
+- A result is settled only from a finished game: full regulation minutes played and the scores not level.
 - `market_side` is the betting market's favourite, where known. The `market_wins` and `market_losses` figures are that favourite's own record on the same games.
 - `shadow` is a second model (Star power) computed at the lock beside the main one. It is shown for comparison and is no part of the record.
 - `with_without` gives the shadow model's win chance for each side with and without its top-rated player.

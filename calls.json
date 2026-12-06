@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T08:55:42+10:00",
+ "updated_at": "2026-12-07T09:08:59+10:00",
  "label": "Rehearsal",
  "record": {
   "scored": 3,
@@ -15,7 +15,7 @@
    "tip_aest": "2026-12-05T10:00:00+10:00",
    "away": "PHI",
    "home": "ATL",
-   "round": null,
+   "round": "NBA Cup quarterfinal",
    "model": "pregame-v2",
    "pick": "ATL",
    "win_pct": 62.3,
@@ -48,7 +48,7 @@
    "tip_aest": "2026-12-05T12:30:00+10:00",
    "away": "SAS",
    "home": "DAL",
-   "round": null,
+   "round": "NBA Cup quarterfinal",
    "model": "pregame-v2",
    "pick": "SAS",
    "win_pct": 65.6,
@@ -81,7 +81,7 @@
    "tip_aest": "2026-12-06T10:30:00+10:00",
    "away": "BOS",
    "home": "DET",
-   "round": null,
+   "round": "NBA Cup quarterfinal",
    "model": "pregame-v1",
    "pick": "DET",
    "win_pct": 52.4,
@@ -127,7 +127,7 @@
    "tip_aest": "2026-12-07T06:30:00+10:00",
    "away": "PHX",
    "home": "HOU",
-   "round": null,
+   "round": "Regular season",
    "model": "pregame-v2",
    "pick": "HOU",
    "win_pct": 75.1,
@@ -181,7 +181,7 @@
    "tip_aest": "2026-12-07T08:00:00+10:00",
    "away": "MIL",
    "home": "UTA",
-   "round": null,
+   "round": "Regular season",
    "model": "pregame-v2",
    "pick": "MIL",
    "win_pct": 50.9,
@@ -235,7 +235,7 @@
    "tip_aest": "2026-12-07T09:00:00+10:00",
    "away": "ORL",
    "home": "CLE",
-   "round": null,
+   "round": "Regular season",
    "model": "pregame-v2",
    "pick": "CLE",
    "win_pct": 56.8,
@@ -289,7 +289,7 @@
    "tip_aest": "2026-12-07T09:00:00+10:00",
    "away": "WAS",
    "home": "NYK",
-   "round": null,
+   "round": "Regular season",
    "model": "pregame-v2",
    "pick": "NYK",
    "win_pct": 86.1,
@@ -343,7 +343,7 @@
    "tip_aest": "2026-12-07T10:00:00+10:00",
    "away": "LAC",
    "home": "MIN",
-   "round": null,
+   "round": "Regular season",
    "model": "pregame-v2",
    "pick": "MIN",
    "win_pct": 76.6,
@@ -397,7 +397,7 @@
    "tip_aest": "2026-12-07T10:00:00+10:00",
    "away": "LAL",
    "home": "OKC",
-   "round": null,
+   "round": "Regular season",
    "model": "pregame-v2",
    "pick": "OKC",
    "win_pct": 54.9,
@@ -453,7 +453,7 @@
    "tip_aest": "2026-12-07T12:00:00+10:00",
    "away": "SAC",
    "home": "DEN",
-   "round": null,
+   "round": "Regular season",
    "model": null,
    "pick": null,
    "win_pct": null,
@@ -467,7 +467,7 @@
     "pick": "DEN",
     "win_pct": 83.6
    },
-   "early_at": "2026-12-07T08:55:38+10:00",
+   "early_at": "2026-12-07T09:08:57+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -475,7 +475,7 @@
    "tip_aest": "2026-12-08T10:00:00+10:00",
    "away": "MIA",
    "home": "IND",
-   "round": null,
+   "round": "Regular season",
    "model": null,
    "pick": null,
    "win_pct": null,
@@ -489,7 +489,7 @@
     "pick": "MIA",
     "win_pct": 57.1
    },
-   "early_at": "2026-12-07T08:55:38+10:00",
+   "early_at": "2026-12-07T09:08:57+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -497,7 +497,7 @@
    "tip_aest": "2026-12-08T10:30:00+10:00",
    "away": "CHA",
    "home": "TOR",
-   "round": null,
+   "round": "Regular season",
    "model": null,
    "pick": null,
    "win_pct": null,
@@ -511,7 +511,7 @@
     "pick": "TOR",
     "win_pct": 59.4
    },
-   "early_at": "2026-12-07T08:55:38+10:00",
+   "early_at": "2026-12-07T09:08:57+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -519,7 +519,7 @@
    "tip_aest": "2026-12-08T11:00:00+10:00",
    "away": "BKN",
    "home": "CHI",
-   "round": null,
+   "round": "Regular season",
    "model": null,
    "pick": null,
    "win_pct": null,
@@ -533,7 +533,7 @@
     "pick": "CHI",
     "win_pct": 55.5
    },
-   "early_at": "2026-12-07T08:55:38+10:00",
+   "early_at": "2026-12-07T09:08:57+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -541,21 +541,21 @@
    "tip_aest": "2026-12-08T11:00:00+10:00",
    "away": "GSW",
    "home": "NOP",
-   "round": null,
+   "round": "Regular season",
    "model": null,
    "pick": null,
    "win_pct": null,
    "early_team": {
-    "model": "pregame-v1",
+    "model": "pregame-v2",
     "pick": "GSW",
-    "win_pct": 61.5,
-    "margin": 3.5
+    "win_pct": 61.2,
+    "margin": 3.3
    },
    "early_star": {
     "pick": "GSW",
-    "win_pct": 57.5
+    "win_pct": 60.0
    },
-   "early_at": "2026-12-07T08:55:38+10:00",
+   "early_at": "2026-12-07T09:08:57+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -563,7 +563,7 @@
    "tip_aest": "2026-12-09T10:00:00+10:00",
    "away": "BOS",
    "home": "ATL",
-   "round": null,
+   "round": "NBA Cup semifinal",
    "model": null,
    "pick": null,
    "win_pct": null,
@@ -577,7 +577,7 @@
    "tip_aest": "2026-12-09T12:30:00+10:00",
    "away": "SAS",
    "home": "MEM",
-   "round": null,
+   "round": "NBA Cup semifinal",
    "model": null,
    "pick": null,
    "win_pct": null,
