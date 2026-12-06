@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T08:38:58+10:00",
+ "updated_at": "2026-12-07T08:55:42+10:00",
  "label": "Rehearsal",
  "record": {
   "scored": 3,
@@ -337,30 +337,60 @@
     "win_pct": 71.7
    },
    "early_last_at": "2026-12-07T07:38:57+10:00"
-  }
- ],
- "upcoming": [
+  },
   {
    "game_id": "0022601209",
    "tip_aest": "2026-12-07T10:00:00+10:00",
    "away": "LAC",
    "home": "MIN",
    "round": null,
-   "model": null,
-   "pick": null,
-   "win_pct": null,
-   "early_team": {
+   "model": "pregame-v2",
+   "pick": "MIN",
+   "win_pct": 76.6,
+   "margin": 10.3,
+   "locked_at_aest": "2026-12-07T08:54:44+10:00",
+   "minutes_before_tip": 65,
+   "commit": "631381c4c69720e1012996fdbbb7f016ee732eb3",
+   "receipt": "2026-12-06T225449Z.json",
+   "pushed_at_utc": "2026-12-06T22:54:46Z",
+   "final_away": null,
+   "final_home": null,
+   "result": "pending",
+   "margin_error": null,
+   "market_side": "MIN",
+   "crowd_lean": null,
+   "shadow": {
+    "model": "pregame-v4x",
+    "pick": "MIN",
+    "win_pct": 65.9,
+    "label": "pregame-v4x · shadow · PP-0031"
+   },
+   "with_without": [
+    {
+     "team": "LAC",
+     "player": "Darius Garland",
+     "with_pct": 34.1,
+     "without_pct": 34.6
+    },
+    {
+     "team": "MIN",
+     "player": "Trey Lyles",
+     "with_pct": 65.9,
+     "without_pct": 61.8
+    }
+   ],
+   "shadow_backcalc": null,
+   "early_team_last": {
     "model": "pregame-v2",
     "pick": "MIN",
     "win_pct": 76.6,
     "margin": 10.3
    },
-   "early_star": {
+   "early_star_last": {
     "pick": "MIN",
     "win_pct": 65.9
    },
-   "early_at": "2026-12-07T08:38:56+10:00",
-   "early_label": "early, assumes the current injury report holds until tip"
+   "early_last_at": "2026-12-07T08:38:56+10:00"
   },
   {
    "game_id": "0022601210",
@@ -368,22 +398,56 @@
    "away": "LAL",
    "home": "OKC",
    "round": null,
-   "model": null,
-   "pick": null,
-   "win_pct": null,
-   "early_team": {
+   "model": "pregame-v2",
+   "pick": "OKC",
+   "win_pct": 54.9,
+   "margin": -0.5,
+   "locked_at_aest": "2026-12-07T08:54:44+10:00",
+   "minutes_before_tip": 65,
+   "commit": "631381c4c69720e1012996fdbbb7f016ee732eb3",
+   "receipt": "2026-12-06T225449Z.json",
+   "pushed_at_utc": "2026-12-06T22:54:46Z",
+   "final_away": null,
+   "final_home": null,
+   "result": "pending",
+   "margin_error": null,
+   "market_side": "LAL",
+   "crowd_lean": null,
+   "shadow": {
+    "model": "pregame-v4x",
+    "pick": "OKC",
+    "win_pct": 64.8,
+    "label": "pregame-v4x · shadow · PP-0031"
+   },
+   "with_without": [
+    {
+     "team": "LAL",
+     "player": "Luka Dončić",
+     "with_pct": 35.2,
+     "without_pct": 26.1
+    },
+    {
+     "team": "OKC",
+     "player": "Shai Gilgeous-Alexander",
+     "with_pct": 64.8,
+     "without_pct": 44.9
+    }
+   ],
+   "shadow_backcalc": null,
+   "early_team_last": {
     "model": "pregame-v2",
     "pick": "OKC",
     "win_pct": 54.9,
     "margin": -0.5
    },
-   "early_star": {
+   "early_star_last": {
     "pick": "OKC",
     "win_pct": 64.8
    },
-   "early_at": "2026-12-07T08:38:56+10:00",
-   "early_label": "early, assumes the current injury report holds until tip"
-  },
+   "early_last_at": "2026-12-07T08:38:56+10:00"
+  }
+ ],
+ "upcoming": [
   {
    "game_id": "0022601211",
    "tip_aest": "2026-12-07T12:00:00+10:00",
@@ -403,7 +467,7 @@
     "pick": "DEN",
     "win_pct": 83.6
    },
-   "early_at": "2026-12-07T08:38:56+10:00",
+   "early_at": "2026-12-07T08:55:38+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -425,7 +489,7 @@
     "pick": "MIA",
     "win_pct": 57.1
    },
-   "early_at": "2026-12-07T08:38:56+10:00",
+   "early_at": "2026-12-07T08:55:38+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -447,7 +511,7 @@
     "pick": "TOR",
     "win_pct": 59.4
    },
-   "early_at": "2026-12-07T08:38:56+10:00",
+   "early_at": "2026-12-07T08:55:38+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -469,7 +533,7 @@
     "pick": "CHI",
     "win_pct": 55.5
    },
-   "early_at": "2026-12-07T08:38:56+10:00",
+   "early_at": "2026-12-07T08:55:38+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -491,7 +555,7 @@
     "pick": "GSW",
     "win_pct": 57.5
    },
-   "early_at": "2026-12-07T08:38:56+10:00",
+   "early_at": "2026-12-07T08:55:38+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
