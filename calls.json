@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T06:38:56+10:00",
+ "updated_at": "2026-12-07T06:55:40+10:00",
  "label": "Rehearsal",
  "record": {
   "scored": 3,
@@ -175,31 +175,63 @@
     "win_pct": 75.1
    },
    "early_last_at": "2026-12-07T05:08:54+10:00"
-  }
- ],
- "upcoming": [
+  },
   {
    "game_id": "0022601206",
    "tip_aest": "2026-12-07T08:00:00+10:00",
    "away": "MIL",
    "home": "UTA",
    "round": null,
-   "model": null,
-   "pick": null,
-   "win_pct": null,
-   "early_team": {
+   "model": "pregame-v2",
+   "pick": "MIL",
+   "win_pct": 50.9,
+   "margin": -2.6,
+   "locked_at_aest": "2026-12-07T06:54:42+10:00",
+   "minutes_before_tip": 65,
+   "commit": "57c6f10060004c46ceba12fdb81d46ebbe3d5c89",
+   "receipt": "2026-12-06T205447Z.json",
+   "pushed_at_utc": "2026-12-06T20:54:43Z",
+   "final_away": null,
+   "final_home": null,
+   "result": "pending",
+   "margin_error": null,
+   "market_side": "UTA",
+   "crowd_lean": null,
+   "shadow": {
+    "model": "pregame-v4x",
+    "pick": "MIL",
+    "win_pct": 54.8,
+    "label": "pregame-v4x · shadow · PP-0031"
+   },
+   "with_without": [
+    {
+     "team": "MIL",
+     "player": "AJ Green",
+     "with_pct": 54.8,
+     "without_pct": 53.7
+    },
+    {
+     "team": "UTA",
+     "player": "Jusuf Nurkić",
+     "with_pct": 45.2,
+     "without_pct": 40.2
+    }
+   ],
+   "shadow_backcalc": null,
+   "early_team_last": {
     "model": "pregame-v2",
     "pick": "MIL",
     "win_pct": 50.9,
     "margin": -2.6
    },
-   "early_star": {
+   "early_star_last": {
     "pick": "MIL",
     "win_pct": 54.8
    },
-   "early_at": "2026-12-07T06:38:54+10:00",
-   "early_label": "early, changes until the lock"
-  },
+   "early_last_at": "2026-12-07T06:38:54+10:00"
+  }
+ ],
+ "upcoming": [
   {
    "game_id": "0022601207",
    "tip_aest": "2026-12-07T09:00:00+10:00",
@@ -219,7 +251,7 @@
     "pick": "ORL",
     "win_pct": 52.0
    },
-   "early_at": "2026-12-07T06:38:54+10:00",
+   "early_at": "2026-12-07T06:55:36+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -241,7 +273,7 @@
     "pick": "NYK",
     "win_pct": 72.3
    },
-   "early_at": "2026-12-07T06:38:54+10:00",
+   "early_at": "2026-12-07T06:55:36+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -263,7 +295,7 @@
     "pick": "MIN",
     "win_pct": 67.6
    },
-   "early_at": "2026-12-07T06:38:54+10:00",
+   "early_at": "2026-12-07T06:55:36+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -285,7 +317,7 @@
     "pick": "OKC",
     "win_pct": 62.3
    },
-   "early_at": "2026-12-07T06:38:54+10:00",
+   "early_at": "2026-12-07T06:55:36+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -307,7 +339,7 @@
     "pick": "DEN",
     "win_pct": 84.5
    },
-   "early_at": "2026-12-07T06:38:54+10:00",
+   "early_at": "2026-12-07T06:55:36+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -327,9 +359,9 @@
    },
    "early_star": {
     "pick": "MIA",
-    "win_pct": 57.2
+    "win_pct": 53.0
    },
-   "early_at": "2026-12-07T06:38:54+10:00",
+   "early_at": "2026-12-07T06:55:36+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -351,7 +383,7 @@
     "pick": "TOR",
     "win_pct": 57.7
    },
-   "early_at": "2026-12-07T06:38:54+10:00",
+   "early_at": "2026-12-07T06:55:36+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -373,7 +405,7 @@
     "pick": "CHI",
     "win_pct": 53.8
    },
-   "early_at": "2026-12-07T06:38:54+10:00",
+   "early_at": "2026-12-07T06:55:36+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -395,7 +427,7 @@
     "pick": "GSW",
     "win_pct": 57.5
    },
-   "early_at": "2026-12-07T06:38:54+10:00",
+   "early_at": "2026-12-07T06:55:36+10:00",
    "early_label": "early, changes until the lock"
   },
   {
