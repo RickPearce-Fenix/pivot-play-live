@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T20:55:16+10:00",
+ "updated_at": "2026-12-06T21:54:04+10:00",
  "label": "Rehearsal",
  "record": {
   "scored": 3,
@@ -32,7 +32,16 @@
    "market_side": "PHI",
    "crowd_lean": null,
    "shadow": null,
-   "with_without": []
+   "with_without": [],
+   "shadow_backcalc": {
+    "model": "pregame-v4x",
+    "pick": "ATL",
+    "win_pct": 58.0,
+    "label": "back-calculated after the result, not a locked call"
+   },
+   "early_team_last": null,
+   "early_star_last": null,
+   "early_last_at": null
   },
   {
    "game_id": "0022601203",
@@ -56,7 +65,16 @@
    "market_side": "SAS",
    "crowd_lean": null,
    "shadow": null,
-   "with_without": []
+   "with_without": [],
+   "shadow_backcalc": {
+    "model": "pregame-v4x",
+    "pick": "SAS",
+    "win_pct": 71.6,
+    "label": "back-calculated after the result, not a locked call"
+   },
+   "early_team_last": null,
+   "early_star_last": null,
+   "early_last_at": null
   },
   {
    "game_id": "0022601201",
@@ -98,7 +116,11 @@
      "with_pct": 49.2,
      "without_pct": 42.8
     }
-   ]
+   ],
+   "shadow_backcalc": null,
+   "early_team_last": null,
+   "early_star_last": null,
+   "early_last_at": null
   }
  ],
  "upcoming": [
@@ -110,7 +132,19 @@
    "round": null,
    "model": null,
    "pick": null,
-   "win_pct": null
+   "win_pct": null,
+   "early_team": {
+    "model": "pregame-v2",
+    "pick": "HOU",
+    "win_pct": 74.4,
+    "margin": 8.0
+   },
+   "early_star": {
+    "pick": "HOU",
+    "win_pct": 71.8
+   },
+   "early_at": "2026-12-06T21:54:03+10:00",
+   "early_label": "early, changes until the lock"
   },
   {
    "game_id": "0022601206",
@@ -120,7 +154,19 @@
    "round": null,
    "model": null,
    "pick": null,
-   "win_pct": null
+   "win_pct": null,
+   "early_team": {
+    "model": "pregame-v2",
+    "pick": "MIL",
+    "win_pct": 50.9,
+    "margin": -2.6
+   },
+   "early_star": {
+    "pick": "MIL",
+    "win_pct": 54.5
+   },
+   "early_at": "2026-12-06T21:54:03+10:00",
+   "early_label": "early, changes until the lock"
   },
   {
    "game_id": "0022601207",
@@ -130,7 +176,19 @@
    "round": null,
    "model": null,
    "pick": null,
-   "win_pct": null
+   "win_pct": null,
+   "early_team": {
+    "model": "pregame-v2",
+    "pick": "CLE",
+    "win_pct": 56.8,
+    "margin": 2.2
+   },
+   "early_star": {
+    "pick": "ORL",
+    "win_pct": 51.7
+   },
+   "early_at": "2026-12-06T21:54:03+10:00",
+   "early_label": "early, changes until the lock"
   },
   {
    "game_id": "0022601208",
@@ -140,7 +198,19 @@
    "round": null,
    "model": null,
    "pick": null,
-   "win_pct": null
+   "win_pct": null,
+   "early_team": {
+    "model": "pregame-v2",
+    "pick": "NYK",
+    "win_pct": 85.6,
+    "margin": 12.8
+   },
+   "early_star": {
+    "pick": "NYK",
+    "win_pct": 72.3
+   },
+   "early_at": "2026-12-06T21:54:03+10:00",
+   "early_label": "early, changes until the lock"
   },
   {
    "game_id": "0022601209",
@@ -150,7 +220,19 @@
    "round": null,
    "model": null,
    "pick": null,
-   "win_pct": null
+   "win_pct": null,
+   "early_team": {
+    "model": "pregame-v2",
+    "pick": "MIN",
+    "win_pct": 75.5,
+    "margin": 10.6
+   },
+   "early_star": {
+    "pick": "MIN",
+    "win_pct": 69.6
+   },
+   "early_at": "2026-12-06T21:54:03+10:00",
+   "early_label": "early, changes until the lock"
   },
   {
    "game_id": "0022601210",
@@ -160,7 +242,19 @@
    "round": null,
    "model": null,
    "pick": null,
-   "win_pct": null
+   "win_pct": null,
+   "early_team": {
+    "model": "pregame-v2",
+    "pick": "OKC",
+    "win_pct": 54.9,
+    "margin": -0.5
+   },
+   "early_star": {
+    "pick": "OKC",
+    "win_pct": 62.3
+   },
+   "early_at": "2026-12-06T21:54:03+10:00",
+   "early_label": "early, changes until the lock"
   },
   {
    "game_id": "0022601211",
@@ -170,7 +264,19 @@
    "round": null,
    "model": null,
    "pick": null,
-   "win_pct": null
+   "win_pct": null,
+   "early_team": {
+    "model": "pregame-v2",
+    "pick": "DEN",
+    "win_pct": 77.8,
+    "margin": 10.7
+   },
+   "early_star": {
+    "pick": "DEN",
+    "win_pct": 84.5
+   },
+   "early_at": "2026-12-06T21:54:03+10:00",
+   "early_label": "early, changes until the lock"
   },
   {
    "game_id": "0022601212",
@@ -180,7 +286,19 @@
    "round": null,
    "model": null,
    "pick": null,
-   "win_pct": null
+   "win_pct": null,
+   "early_team": {
+    "model": "pregame-v1",
+    "pick": "MIA",
+    "win_pct": 60.7,
+    "margin": 2.3
+   },
+   "early_star": {
+    "pick": "MIA",
+    "win_pct": 57.2
+   },
+   "early_at": "2026-12-06T21:54:03+10:00",
+   "early_label": "early, changes until the lock"
   },
   {
    "game_id": "0022601213",
@@ -190,7 +308,19 @@
    "round": null,
    "model": null,
    "pick": null,
-   "win_pct": null
+   "win_pct": null,
+   "early_team": {
+    "model": "pregame-v1",
+    "pick": "TOR",
+    "win_pct": 68.3,
+    "margin": 7.0
+   },
+   "early_star": {
+    "pick": "TOR",
+    "win_pct": 57.7
+   },
+   "early_at": "2026-12-06T21:54:03+10:00",
+   "early_label": "early, changes until the lock"
   },
   {
    "game_id": "0022601214",
@@ -200,7 +330,19 @@
    "round": null,
    "model": null,
    "pick": null,
-   "win_pct": null
+   "win_pct": null,
+   "early_team": {
+    "model": "pregame-v1",
+    "pick": "CHI",
+    "win_pct": 57.7,
+    "margin": 4.5
+   },
+   "early_star": {
+    "pick": "CHI",
+    "win_pct": 54.9
+   },
+   "early_at": "2026-12-06T21:54:03+10:00",
+   "early_label": "early, changes until the lock"
   },
   {
    "game_id": "0022601215",
@@ -210,7 +352,19 @@
    "round": null,
    "model": null,
    "pick": null,
-   "win_pct": null
+   "win_pct": null,
+   "early_team": {
+    "model": "pregame-v1",
+    "pick": "GSW",
+    "win_pct": 61.5,
+    "margin": 3.5
+   },
+   "early_star": {
+    "pick": "GSW",
+    "win_pct": 57.5
+   },
+   "early_at": "2026-12-06T21:54:03+10:00",
+   "early_label": "early, changes until the lock"
   },
   {
    "game_id": "0022601229",
@@ -220,7 +374,11 @@
    "round": null,
    "model": null,
    "pick": null,
-   "win_pct": null
+   "win_pct": null,
+   "early_team": null,
+   "early_star": null,
+   "early_at": null,
+   "early_label": null
   },
   {
    "game_id": "0022601230",
@@ -230,7 +388,11 @@
    "round": null,
    "model": null,
    "pick": null,
-   "win_pct": null
+   "win_pct": null,
+   "early_team": null,
+   "early_star": null,
+   "early_at": null,
+   "early_label": null
   }
  ]
 }
