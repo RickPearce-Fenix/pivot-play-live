@@ -16,7 +16,8 @@
 ## Upcoming games (`upcoming`)
 
 - `early_team` (the Team model) and `early_star` (the Star power model) are early reads for games tipping within 48 hours, recomputed on every run from the latest results and injury reports. `early_at` is when.
-- Early reads are labelled "early, changes until the lock". They are no calls: they never enter the record, and only the locked call counts.
+- Early reads are labelled "early, assumes the current injury report holds until tip": each is what the model would say at the lock if the latest injury report stayed as it is. A read moves when a report changes or a new result comes in.
+- Early reads are no calls: they never enter the record, and only the locked call counts.
 - `model`, `pick` and `win_pct` stay empty until the game locks, when it moves to `calls`.
 
 ## General

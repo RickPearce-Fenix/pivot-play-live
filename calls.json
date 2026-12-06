@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T07:38:58+10:00",
+ "updated_at": "2026-12-07T08:08:55+10:00",
  "label": "Rehearsal",
  "record": {
   "scored": 3,
@@ -229,30 +229,60 @@
     "win_pct": 54.8
    },
    "early_last_at": "2026-12-07T06:38:54+10:00"
-  }
- ],
- "upcoming": [
+  },
   {
    "game_id": "0022601207",
    "tip_aest": "2026-12-07T09:00:00+10:00",
    "away": "ORL",
    "home": "CLE",
    "round": null,
-   "model": null,
-   "pick": null,
-   "win_pct": null,
-   "early_team": {
+   "model": "pregame-v2",
+   "pick": "CLE",
+   "win_pct": 56.8,
+   "margin": 2.2,
+   "locked_at_aest": "2026-12-07T07:56:01+10:00",
+   "minutes_before_tip": 64,
+   "commit": "e42da3c335a3f270dfd5a907cb68fd3432eee502",
+   "receipt": "2026-12-06T215606Z.json",
+   "pushed_at_utc": "2026-12-06T21:56:03Z",
+   "final_away": null,
+   "final_home": null,
+   "result": "pending",
+   "margin_error": null,
+   "market_side": "CLE",
+   "crowd_lean": null,
+   "shadow": {
+    "model": "pregame-v4x",
+    "pick": "ORL",
+    "win_pct": 52.0,
+    "label": "pregame-v4x · shadow · PP-0031"
+   },
+   "with_without": [
+    {
+     "team": "ORL",
+     "player": "Franz Wagner",
+     "with_pct": 52.0,
+     "without_pct": 46.4
+    },
+    {
+     "team": "CLE",
+     "player": "Donovan Mitchell",
+     "with_pct": 48.0,
+     "without_pct": 37.9
+    }
+   ],
+   "shadow_backcalc": null,
+   "early_team_last": {
     "model": "pregame-v2",
     "pick": "CLE",
     "win_pct": 56.8,
     "margin": 2.2
    },
-   "early_star": {
+   "early_star_last": {
     "pick": "ORL",
     "win_pct": 52.0
    },
-   "early_at": "2026-12-07T07:38:57+10:00",
-   "early_label": "early, changes until the lock"
+   "early_last_at": "2026-12-07T07:38:57+10:00"
   },
   {
    "game_id": "0022601208",
@@ -260,22 +290,56 @@
    "away": "WAS",
    "home": "NYK",
    "round": null,
-   "model": null,
-   "pick": null,
-   "win_pct": null,
-   "early_team": {
+   "model": "pregame-v2",
+   "pick": "NYK",
+   "win_pct": 86.1,
+   "margin": 12.1,
+   "locked_at_aest": "2026-12-07T07:56:01+10:00",
+   "minutes_before_tip": 64,
+   "commit": "e42da3c335a3f270dfd5a907cb68fd3432eee502",
+   "receipt": "2026-12-06T215606Z.json",
+   "pushed_at_utc": "2026-12-06T21:56:03Z",
+   "final_away": null,
+   "final_home": null,
+   "result": "pending",
+   "margin_error": null,
+   "market_side": "NYK",
+   "crowd_lean": null,
+   "shadow": {
+    "model": "pregame-v4x",
+    "pick": "NYK",
+    "win_pct": 71.7,
+    "label": "pregame-v4x · shadow · PP-0031"
+   },
+   "with_without": [
+    {
+     "team": "WAS",
+     "player": "Anthony Davis",
+     "with_pct": 28.3,
+     "without_pct": 15.4
+    },
+    {
+     "team": "NYK",
+     "player": "Jalen Brunson",
+     "with_pct": 71.7,
+     "without_pct": 66.0
+    }
+   ],
+   "shadow_backcalc": null,
+   "early_team_last": {
     "model": "pregame-v2",
     "pick": "NYK",
     "win_pct": 86.1,
     "margin": 12.1
    },
-   "early_star": {
+   "early_star_last": {
     "pick": "NYK",
     "win_pct": 71.7
    },
-   "early_at": "2026-12-07T07:38:57+10:00",
-   "early_label": "early, changes until the lock"
-  },
+   "early_last_at": "2026-12-07T07:38:57+10:00"
+  }
+ ],
+ "upcoming": [
   {
    "game_id": "0022601209",
    "tip_aest": "2026-12-07T10:00:00+10:00",
@@ -288,15 +352,15 @@
    "early_team": {
     "model": "pregame-v2",
     "pick": "MIN",
-    "win_pct": 75.5,
+    "win_pct": 76.6,
     "margin": 10.6
    },
    "early_star": {
     "pick": "MIN",
     "win_pct": 67.6
    },
-   "early_at": "2026-12-07T07:38:57+10:00",
-   "early_label": "early, changes until the lock"
+   "early_at": "2026-12-07T08:08:54+10:00",
+   "early_label": "early, assumes the current injury report holds until tip"
   },
   {
    "game_id": "0022601210",
@@ -315,10 +379,10 @@
    },
    "early_star": {
     "pick": "OKC",
-    "win_pct": 62.0
+    "win_pct": 64.8
    },
-   "early_at": "2026-12-07T07:38:57+10:00",
-   "early_label": "early, changes until the lock"
+   "early_at": "2026-12-07T08:08:54+10:00",
+   "early_label": "early, assumes the current injury report holds until tip"
   },
   {
    "game_id": "0022601211",
@@ -332,15 +396,15 @@
    "early_team": {
     "model": "pregame-v2",
     "pick": "DEN",
-    "win_pct": 77.8,
+    "win_pct": 78.4,
     "margin": 10.7
    },
    "early_star": {
     "pick": "DEN",
-    "win_pct": 84.5
+    "win_pct": 83.6
    },
-   "early_at": "2026-12-07T07:38:57+10:00",
-   "early_label": "early, changes until the lock"
+   "early_at": "2026-12-07T08:08:54+10:00",
+   "early_label": "early, assumes the current injury report holds until tip"
   },
   {
    "game_id": "0022601212",
@@ -352,17 +416,17 @@
    "pick": null,
    "win_pct": null,
    "early_team": {
-    "model": "pregame-v1",
+    "model": "pregame-v2",
     "pick": "MIA",
-    "win_pct": 60.7,
-    "margin": 2.3
+    "win_pct": 61.5,
+    "margin": 2.0
    },
    "early_star": {
     "pick": "MIA",
-    "win_pct": 53.0
+    "win_pct": 57.1
    },
-   "early_at": "2026-12-07T07:38:57+10:00",
-   "early_label": "early, changes until the lock"
+   "early_at": "2026-12-07T08:08:54+10:00",
+   "early_label": "early, assumes the current injury report holds until tip"
   },
   {
    "game_id": "0022601213",
@@ -381,10 +445,10 @@
    },
    "early_star": {
     "pick": "TOR",
-    "win_pct": 51.7
+    "win_pct": 58.5
    },
-   "early_at": "2026-12-07T07:38:57+10:00",
-   "early_label": "early, changes until the lock"
+   "early_at": "2026-12-07T08:08:54+10:00",
+   "early_label": "early, assumes the current injury report holds until tip"
   },
   {
    "game_id": "0022601214",
@@ -398,15 +462,15 @@
    "early_team": {
     "model": "pregame-v2",
     "pick": "CHI",
-    "win_pct": 53.9,
+    "win_pct": 55.3,
     "margin": 3.2
    },
    "early_star": {
     "pick": "CHI",
-    "win_pct": 53.8
+    "win_pct": 55.5
    },
-   "early_at": "2026-12-07T07:38:57+10:00",
-   "early_label": "early, changes until the lock"
+   "early_at": "2026-12-07T08:08:54+10:00",
+   "early_label": "early, assumes the current injury report holds until tip"
   },
   {
    "game_id": "0022601215",
@@ -427,8 +491,8 @@
     "pick": "GSW",
     "win_pct": 57.5
    },
-   "early_at": "2026-12-07T07:38:57+10:00",
-   "early_label": "early, changes until the lock"
+   "early_at": "2026-12-07T08:08:54+10:00",
+   "early_label": "early, assumes the current injury report holds until tip"
   },
   {
    "game_id": "0022601229",
