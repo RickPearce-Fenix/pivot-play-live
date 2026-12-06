@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T07:08:56+10:00",
+ "updated_at": "2026-12-07T07:24:30+10:00",
  "label": "Rehearsal",
  "record": {
   "scored": 3,
@@ -251,7 +251,7 @@
     "pick": "ORL",
     "win_pct": 52.0
    },
-   "early_at": "2026-12-07T07:08:54+10:00",
+   "early_at": "2026-12-07T07:24:29+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -271,9 +271,9 @@
    },
    "early_star": {
     "pick": "NYK",
-    "win_pct": 72.3
+    "win_pct": 72.7
    },
-   "early_at": "2026-12-07T07:08:54+10:00",
+   "early_at": "2026-12-07T07:24:29+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -295,7 +295,7 @@
     "pick": "MIN",
     "win_pct": 67.6
    },
-   "early_at": "2026-12-07T07:08:54+10:00",
+   "early_at": "2026-12-07T07:24:29+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -317,7 +317,7 @@
     "pick": "OKC",
     "win_pct": 62.0
    },
-   "early_at": "2026-12-07T07:08:54+10:00",
+   "early_at": "2026-12-07T07:24:29+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -339,7 +339,7 @@
     "pick": "DEN",
     "win_pct": 84.5
    },
-   "early_at": "2026-12-07T07:08:54+10:00",
+   "early_at": "2026-12-07T07:24:29+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -361,7 +361,7 @@
     "pick": "MIA",
     "win_pct": 53.0
    },
-   "early_at": "2026-12-07T07:08:54+10:00",
+   "early_at": "2026-12-07T07:24:29+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -381,9 +381,9 @@
    },
    "early_star": {
     "pick": "TOR",
-    "win_pct": 57.7
+    "win_pct": 51.7
    },
-   "early_at": "2026-12-07T07:08:54+10:00",
+   "early_at": "2026-12-07T07:24:29+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -405,7 +405,7 @@
     "pick": "CHI",
     "win_pct": 53.8
    },
-   "early_at": "2026-12-07T07:08:54+10:00",
+   "early_at": "2026-12-07T07:24:29+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -427,7 +427,7 @@
     "pick": "GSW",
     "win_pct": 57.5
    },
-   "early_at": "2026-12-07T07:08:54+10:00",
+   "early_at": "2026-12-07T07:24:29+10:00",
    "early_label": "early, changes until the lock"
   },
   {
