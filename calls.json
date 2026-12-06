@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-06T08:43:45+10:00",
+ "updated_at": "2026-12-06T20:55:16+10:00",
  "label": "Rehearsal",
  "record": {
-  "scored": 2,
+  "scored": 3,
   "hits": 2,
-  "misses": 0,
-  "avg_margin_error": 3.6,
-  "market_wins": 1,
+  "misses": 1,
+  "avg_margin_error": 7.4,
+  "market_wins": 2,
   "market_losses": 1
  },
  "calls": [
@@ -15,7 +15,7 @@
    "tip_aest": "2026-12-05T10:00:00+10:00",
    "away": "PHI",
    "home": "ATL",
-   "round": "NBA Cup group stage",
+   "round": null,
    "model": "pregame-v2",
    "pick": "ATL",
    "win_pct": 62.3,
@@ -39,7 +39,7 @@
    "tip_aest": "2026-12-05T12:30:00+10:00",
    "away": "SAS",
    "home": "DAL",
-   "round": "NBA Cup group stage",
+   "round": null,
    "model": "pregame-v2",
    "pick": "SAS",
    "win_pct": 65.6,
@@ -57,35 +57,57 @@
    "crowd_lean": null,
    "shadow": null,
    "with_without": []
-  }
- ],
- "upcoming": [
+  },
   {
    "game_id": "0022601201",
    "tip_aest": "2026-12-06T10:30:00+10:00",
    "away": "BOS",
    "home": "DET",
-   "round": "Regular season",
-   "model": null,
-   "pick": null,
-   "win_pct": null
-  },
-  {
-   "game_id": "0022601204",
-   "tip_aest": "2026-12-06T13:00:00+10:00",
-   "away": "MEM",
-   "home": "POR",
-   "round": "Regular season",
-   "model": null,
-   "pick": null,
-   "win_pct": null
-  },
+   "round": null,
+   "model": "pregame-v1",
+   "pick": "DET",
+   "win_pct": 52.4,
+   "margin": 1.0,
+   "locked_at_aest": "2026-12-06T09:25:05+10:00",
+   "minutes_before_tip": 65,
+   "commit": "344cecc3b77e35edb7e5d7131eec857b47f5ed42",
+   "receipt": "2026-12-05T232511Z.json",
+   "pushed_at_utc": "2026-12-05T23:25:07Z",
+   "final_away": 117,
+   "final_home": 103,
+   "result": "miss",
+   "margin_error": 14.99,
+   "market_side": "BOS",
+   "crowd_lean": null,
+   "shadow": {
+    "model": "pregame-v4x",
+    "pick": "BOS",
+    "win_pct": 50.8,
+    "label": "pregame-v4x · shadow · PP-0031"
+   },
+   "with_without": [
+    {
+     "team": "BOS",
+     "player": "Jayson Tatum",
+     "with_pct": 50.8,
+     "without_pct": 38.6
+    },
+    {
+     "team": "DET",
+     "player": "Ausar Thompson",
+     "with_pct": 49.2,
+     "without_pct": 42.8
+    }
+   ]
+  }
+ ],
+ "upcoming": [
   {
    "game_id": "0022601205",
    "tip_aest": "2026-12-07T06:30:00+10:00",
    "away": "PHX",
    "home": "HOU",
-   "round": "Regular season",
+   "round": null,
    "model": null,
    "pick": null,
    "win_pct": null
@@ -95,7 +117,7 @@
    "tip_aest": "2026-12-07T08:00:00+10:00",
    "away": "MIL",
    "home": "UTA",
-   "round": "Regular season",
+   "round": null,
    "model": null,
    "pick": null,
    "win_pct": null
@@ -105,7 +127,7 @@
    "tip_aest": "2026-12-07T09:00:00+10:00",
    "away": "ORL",
    "home": "CLE",
-   "round": "Regular season",
+   "round": null,
    "model": null,
    "pick": null,
    "win_pct": null
@@ -115,7 +137,7 @@
    "tip_aest": "2026-12-07T09:00:00+10:00",
    "away": "WAS",
    "home": "NYK",
-   "round": "Regular season",
+   "round": null,
    "model": null,
    "pick": null,
    "win_pct": null
@@ -125,7 +147,7 @@
    "tip_aest": "2026-12-07T10:00:00+10:00",
    "away": "LAC",
    "home": "MIN",
-   "round": "Regular season",
+   "round": null,
    "model": null,
    "pick": null,
    "win_pct": null
@@ -135,7 +157,7 @@
    "tip_aest": "2026-12-07T10:00:00+10:00",
    "away": "LAL",
    "home": "OKC",
-   "round": "Regular season",
+   "round": null,
    "model": null,
    "pick": null,
    "win_pct": null
@@ -145,7 +167,7 @@
    "tip_aest": "2026-12-07T12:00:00+10:00",
    "away": "SAC",
    "home": "DEN",
-   "round": "Regular season",
+   "round": null,
    "model": null,
    "pick": null,
    "win_pct": null
@@ -155,7 +177,7 @@
    "tip_aest": "2026-12-08T10:00:00+10:00",
    "away": "MIA",
    "home": "IND",
-   "round": "Regular season",
+   "round": null,
    "model": null,
    "pick": null,
    "win_pct": null
@@ -165,7 +187,7 @@
    "tip_aest": "2026-12-08T10:30:00+10:00",
    "away": "CHA",
    "home": "TOR",
-   "round": "Regular season",
+   "round": null,
    "model": null,
    "pick": null,
    "win_pct": null
@@ -175,7 +197,7 @@
    "tip_aest": "2026-12-08T11:00:00+10:00",
    "away": "BKN",
    "home": "CHI",
-   "round": "Regular season",
+   "round": null,
    "model": null,
    "pick": null,
    "win_pct": null
@@ -185,7 +207,27 @@
    "tip_aest": "2026-12-08T11:00:00+10:00",
    "away": "GSW",
    "home": "NOP",
-   "round": "Regular season",
+   "round": null,
+   "model": null,
+   "pick": null,
+   "win_pct": null
+  },
+  {
+   "game_id": "0022601229",
+   "tip_aest": "2026-12-09T10:00:00+10:00",
+   "away": "BOS",
+   "home": "ATL",
+   "round": null,
+   "model": null,
+   "pick": null,
+   "win_pct": null
+  },
+  {
+   "game_id": "0022601230",
+   "tip_aest": "2026-12-09T12:30:00+10:00",
+   "away": "SAS",
+   "home": "MEM",
+   "round": null,
    "model": null,
    "pick": null,
    "win_pct": null
