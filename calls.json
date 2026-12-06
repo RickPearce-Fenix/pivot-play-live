@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T08:08:55+10:00",
+ "updated_at": "2026-12-07T08:24:29+10:00",
  "label": "Rehearsal",
  "record": {
   "scored": 3,
@@ -359,7 +359,7 @@
     "pick": "MIN",
     "win_pct": 67.6
    },
-   "early_at": "2026-12-07T08:08:54+10:00",
+   "early_at": "2026-12-07T08:24:28+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -381,7 +381,7 @@
     "pick": "OKC",
     "win_pct": 64.8
    },
-   "early_at": "2026-12-07T08:08:54+10:00",
+   "early_at": "2026-12-07T08:24:28+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -403,7 +403,7 @@
     "pick": "DEN",
     "win_pct": 83.6
    },
-   "early_at": "2026-12-07T08:08:54+10:00",
+   "early_at": "2026-12-07T08:24:28+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -425,7 +425,7 @@
     "pick": "MIA",
     "win_pct": 57.1
    },
-   "early_at": "2026-12-07T08:08:54+10:00",
+   "early_at": "2026-12-07T08:24:28+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -438,16 +438,16 @@
    "pick": null,
    "win_pct": null,
    "early_team": {
-    "model": "pregame-v1",
+    "model": "pregame-v2",
     "pick": "TOR",
-    "win_pct": 68.3,
-    "margin": 7.0
+    "win_pct": 69.4,
+    "margin": 7.7
    },
    "early_star": {
     "pick": "TOR",
-    "win_pct": 58.5
+    "win_pct": 59.4
    },
-   "early_at": "2026-12-07T08:08:54+10:00",
+   "early_at": "2026-12-07T08:24:28+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -469,7 +469,7 @@
     "pick": "CHI",
     "win_pct": 55.5
    },
-   "early_at": "2026-12-07T08:08:54+10:00",
+   "early_at": "2026-12-07T08:24:28+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -491,7 +491,7 @@
     "pick": "GSW",
     "win_pct": 57.5
    },
-   "early_at": "2026-12-07T08:08:54+10:00",
+   "early_at": "2026-12-07T08:24:28+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
