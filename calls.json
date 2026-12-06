@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T05:08:55+10:00",
+ "updated_at": "2026-12-07T05:26:01+10:00",
  "label": "Rehearsal",
  "record": {
   "scored": 3,
@@ -121,31 +121,63 @@
    "early_team_last": null,
    "early_star_last": null,
    "early_last_at": null
-  }
- ],
- "upcoming": [
+  },
   {
    "game_id": "0022601205",
    "tip_aest": "2026-12-07T06:30:00+10:00",
    "away": "PHX",
    "home": "HOU",
    "round": null,
-   "model": null,
-   "pick": null,
-   "win_pct": null,
-   "early_team": {
+   "model": "pregame-v2",
+   "pick": "HOU",
+   "win_pct": 75.1,
+   "margin": 8.0,
+   "locked_at_aest": "2026-12-07T05:25:02+10:00",
+   "minutes_before_tip": 65,
+   "commit": "4e5c47bc12a6c93d69fb35e4f27cba0204631ded",
+   "receipt": "2026-12-06T192508Z.json",
+   "pushed_at_utc": "2026-12-06T19:25:04Z",
+   "final_away": null,
+   "final_home": null,
+   "result": "pending",
+   "margin_error": null,
+   "market_side": "HOU",
+   "crowd_lean": null,
+   "shadow": {
+    "model": "pregame-v4x",
+    "pick": "HOU",
+    "win_pct": 75.1,
+    "label": "pregame-v4x · shadow · PP-0031"
+   },
+   "with_without": [
+    {
+     "team": "PHX",
+     "player": "Devin Booker",
+     "with_pct": 24.9,
+     "without_pct": 25.8
+    },
+    {
+     "team": "HOU",
+     "player": "Steven Adams",
+     "with_pct": 75.1,
+     "without_pct": 71.6
+    }
+   ],
+   "shadow_backcalc": null,
+   "early_team_last": {
     "model": "pregame-v2",
     "pick": "HOU",
     "win_pct": 75.1,
     "margin": 8.0
    },
-   "early_star": {
+   "early_star_last": {
     "pick": "HOU",
     "win_pct": 75.1
    },
-   "early_at": "2026-12-07T05:08:54+10:00",
-   "early_label": "early, changes until the lock"
-  },
+   "early_last_at": "2026-12-07T05:08:54+10:00"
+  }
+ ],
+ "upcoming": [
   {
    "game_id": "0022601206",
    "tip_aest": "2026-12-07T08:00:00+10:00",
@@ -165,7 +197,7 @@
     "pick": "MIL",
     "win_pct": 54.8
    },
-   "early_at": "2026-12-07T05:08:54+10:00",
+   "early_at": "2026-12-07T05:25:58+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -187,7 +219,7 @@
     "pick": "ORL",
     "win_pct": 52.0
    },
-   "early_at": "2026-12-07T05:08:54+10:00",
+   "early_at": "2026-12-07T05:25:58+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -209,7 +241,7 @@
     "pick": "NYK",
     "win_pct": 72.3
    },
-   "early_at": "2026-12-07T05:08:54+10:00",
+   "early_at": "2026-12-07T05:25:58+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -231,7 +263,7 @@
     "pick": "MIN",
     "win_pct": 67.6
    },
-   "early_at": "2026-12-07T05:08:54+10:00",
+   "early_at": "2026-12-07T05:25:58+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -253,7 +285,7 @@
     "pick": "OKC",
     "win_pct": 62.3
    },
-   "early_at": "2026-12-07T05:08:54+10:00",
+   "early_at": "2026-12-07T05:25:58+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -275,7 +307,7 @@
     "pick": "DEN",
     "win_pct": 84.5
    },
-   "early_at": "2026-12-07T05:08:54+10:00",
+   "early_at": "2026-12-07T05:25:58+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -297,7 +329,7 @@
     "pick": "MIA",
     "win_pct": 57.2
    },
-   "early_at": "2026-12-07T05:08:54+10:00",
+   "early_at": "2026-12-07T05:25:58+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -319,7 +351,7 @@
     "pick": "TOR",
     "win_pct": 57.7
    },
-   "early_at": "2026-12-07T05:08:54+10:00",
+   "early_at": "2026-12-07T05:25:58+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -341,7 +373,7 @@
     "pick": "CHI",
     "win_pct": 56.1
    },
-   "early_at": "2026-12-07T05:08:54+10:00",
+   "early_at": "2026-12-07T05:25:58+10:00",
    "early_label": "early, changes until the lock"
   },
   {
@@ -363,7 +395,7 @@
     "pick": "GSW",
     "win_pct": 57.5
    },
-   "early_at": "2026-12-07T05:08:54+10:00",
+   "early_at": "2026-12-07T05:25:58+10:00",
    "early_label": "early, changes until the lock"
   },
   {
