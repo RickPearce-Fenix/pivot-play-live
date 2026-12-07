@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T15:09:05+10:00",
+ "updated_at": "2026-12-07T15:24:05+10:00",
  "label": "Rehearsal",
  "record": {
   "scored": 10,
@@ -38,6 +38,7 @@
     "model": "pregame-v4x",
     "pick": "ATL",
     "win_pct": 58.0,
+    "margin": 2.7,
     "label": "back-calculated after the result, not a locked call"
    },
    "early_team_last": null,
@@ -72,6 +73,7 @@
     "model": "pregame-v4x",
     "pick": "SAS",
     "win_pct": 71.6,
+    "margin": 6.6,
     "label": "back-calculated after the result, not a locked call"
    },
    "early_team_last": null,
@@ -86,7 +88,7 @@
    "round": "NBA Cup quarterfinal",
    "model": "pregame-v1",
    "pick": "DET",
-   "win_pct": 52.4,
+   "win_pct": 52.5,
    "margin": 1.0,
    "locked_at_aest": "2026-12-06T09:25:05+10:00",
    "minutes_before_tip": 65,
@@ -103,6 +105,7 @@
     "model": "pregame-v4x",
     "pick": "BOS",
     "win_pct": 50.8,
+    "margin": 1.6,
     "label": "pregame-v4x · shadow · PP-0031"
    },
    "with_without": [
@@ -110,13 +113,17 @@
      "team": "BOS",
      "player": "Jayson Tatum",
      "with_pct": 50.8,
-     "without_pct": 38.6
+     "without_pct": 38.6,
+     "margin_with": 1.6,
+     "margin_without": -3.2
     },
     {
      "team": "DET",
      "player": "Ausar Thompson",
      "with_pct": 49.2,
-     "without_pct": 42.8
+     "without_pct": 42.8,
+     "margin_with": -1.6,
+     "margin_without": -2.7
     }
    ],
    "shadow_status": "in_file",
@@ -150,6 +157,7 @@
     "model": "pregame-v4x",
     "pick": "HOU",
     "win_pct": 75.1,
+    "margin": 7.8,
     "label": "pregame-v4x · shadow · PP-0031"
    },
    "with_without": [
@@ -157,13 +165,17 @@
      "team": "PHX",
      "player": "Devin Booker",
      "with_pct": 24.9,
-     "without_pct": 25.8
+     "without_pct": 25.8,
+     "margin_with": -7.8,
+     "margin_without": -8.9
     },
     {
      "team": "HOU",
      "player": "Steven Adams",
      "with_pct": 75.1,
-     "without_pct": 71.6
+     "without_pct": 71.6,
+     "margin_with": 7.8,
+     "margin_without": 6.7
     }
    ],
    "shadow_status": "in_file",
@@ -205,6 +217,7 @@
     "model": "pregame-v4x",
     "pick": "MIL",
     "win_pct": 54.8,
+    "margin": -1.3,
     "label": "pregame-v4x · shadow · PP-0031"
    },
    "with_without": [
@@ -212,13 +225,17 @@
      "team": "MIL",
      "player": "AJ Green",
      "with_pct": 54.8,
-     "without_pct": 53.7
+     "without_pct": 53.7,
+     "margin_with": -1.3,
+     "margin_without": -1.6
     },
     {
      "team": "UTA",
      "player": "Jusuf Nurkić",
      "with_pct": 45.2,
-     "without_pct": 40.2
+     "without_pct": 40.3,
+     "margin_with": 1.3,
+     "margin_without": -0.6
     }
    ],
    "shadow_status": "in_file",
@@ -260,6 +277,7 @@
     "model": "pregame-v4x",
     "pick": "ORL",
     "win_pct": 52.0,
+    "margin": 0.1,
     "label": "pregame-v4x · shadow · PP-0031"
    },
    "with_without": [
@@ -267,13 +285,17 @@
      "team": "ORL",
      "player": "Franz Wagner",
      "with_pct": 52.0,
-     "without_pct": 46.4
+     "without_pct": 46.4,
+     "margin_with": 0.1,
+     "margin_without": -3.1
     },
     {
      "team": "CLE",
      "player": "Donovan Mitchell",
      "with_pct": 48.0,
-     "without_pct": 37.9
+     "without_pct": 37.9,
+     "margin_with": -0.1,
+     "margin_without": -3.2
     }
    ],
    "shadow_status": "in_file",
@@ -315,6 +337,7 @@
     "model": "pregame-v4x",
     "pick": "NYK",
     "win_pct": 71.7,
+    "margin": 8.1,
     "label": "pregame-v4x · shadow · PP-0031"
    },
    "with_without": [
@@ -322,13 +345,17 @@
      "team": "WAS",
      "player": "Anthony Davis",
      "with_pct": 28.3,
-     "without_pct": 15.4
+     "without_pct": 15.4,
+     "margin_with": -8.1,
+     "margin_without": -12.0
     },
     {
      "team": "NYK",
      "player": "Jalen Brunson",
      "with_pct": 71.7,
-     "without_pct": 66.0
+     "without_pct": 66.0,
+     "margin_with": 8.1,
+     "margin_without": 6.0
     }
    ],
    "shadow_status": "in_file",
@@ -370,6 +397,7 @@
     "model": "pregame-v4x",
     "pick": "MIN",
     "win_pct": 65.9,
+    "margin": 6.6,
     "label": "pregame-v4x · shadow · PP-0031"
    },
    "with_without": [
@@ -377,13 +405,17 @@
      "team": "LAC",
      "player": "Darius Garland",
      "with_pct": 34.1,
-     "without_pct": 34.6
+     "without_pct": 34.6,
+     "margin_with": -6.6,
+     "margin_without": -7.0
     },
     {
      "team": "MIN",
      "player": "Trey Lyles",
      "with_pct": 65.9,
-     "without_pct": 61.8
+     "without_pct": 61.8,
+     "margin_with": 6.6,
+     "margin_without": 4.5
     }
    ],
    "shadow_status": "in_file",
@@ -425,6 +457,7 @@
     "model": "pregame-v4x",
     "pick": "OKC",
     "win_pct": 64.8,
+    "margin": 4.0,
     "label": "pregame-v4x · shadow · PP-0031"
    },
    "with_without": [
@@ -432,13 +465,17 @@
      "team": "LAL",
      "player": "Luka Dončić",
      "with_pct": 35.2,
-     "without_pct": 26.1
+     "without_pct": 26.1,
+     "margin_with": -4.0,
+     "margin_without": -7.1
     },
     {
      "team": "OKC",
      "player": "Shai Gilgeous-Alexander",
      "with_pct": 64.8,
-     "without_pct": 44.9
+     "without_pct": 44.9,
+     "margin_with": 4.0,
+     "margin_without": -2.2
     }
    ],
    "shadow_status": "in_file",
@@ -480,6 +517,7 @@
     "model": "pregame-v4x",
     "pick": "DEN",
     "win_pct": 83.6,
+    "margin": 12.3,
     "label": "pregame-v4x · shadow · PP-0031"
    },
    "with_without": [
@@ -487,13 +525,17 @@
      "team": "SAC",
      "player": "Domantas Sabonis",
      "with_pct": 16.4,
-     "without_pct": 16.4
+     "without_pct": 16.4,
+     "margin_with": -12.3,
+     "margin_without": -13.2
     },
     {
      "team": "DEN",
      "player": "Nikola Jokić",
      "with_pct": 83.6,
-     "without_pct": 64.3
+     "without_pct": 64.3,
+     "margin_with": 12.3,
+     "margin_without": 5.7
     }
    ],
    "shadow_status": "in_file",
@@ -531,7 +573,7 @@
     "pick": "MIA",
     "win_pct": 57.1
    },
-   "early_at": "2026-12-07T15:09:03+10:00",
+   "early_at": "2026-12-07T15:24:00+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -551,9 +593,9 @@
    },
    "early_star": {
     "pick": "TOR",
-    "win_pct": 58.2
+    "win_pct": 58.3
    },
-   "early_at": "2026-12-07T15:09:03+10:00",
+   "early_at": "2026-12-07T15:24:00+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -568,14 +610,14 @@
    "early_team": {
     "model": "pregame-v2",
     "pick": "CHI",
-    "win_pct": 55.3,
+    "win_pct": 55.4,
     "margin": 3.2
    },
    "early_star": {
     "pick": "CHI",
     "win_pct": 55.5
    },
-   "early_at": "2026-12-07T15:09:03+10:00",
+   "early_at": "2026-12-07T15:24:00+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -597,7 +639,7 @@
     "pick": "GSW",
     "win_pct": 60.0
    },
-   "early_at": "2026-12-07T15:09:03+10:00",
+   "early_at": "2026-12-07T15:24:00+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -619,7 +661,7 @@
     "pick": "BOS",
     "win_pct": 72.8
    },
-   "early_at": "2026-12-07T15:09:03+10:00",
+   "early_at": "2026-12-07T15:24:00+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -641,7 +683,7 @@
     "pick": "SAS",
     "win_pct": 74.1
    },
-   "early_at": "2026-12-07T15:09:03+10:00",
+   "early_at": "2026-12-07T15:24:00+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   }
  ]
