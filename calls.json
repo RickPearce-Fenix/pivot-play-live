@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T09:09:03+10:00",
+ "updated_at": "2026-12-08T09:25:57+10:00",
  "label": "Rehearsal",
  "record": {
   "scored": 10,
@@ -611,31 +611,69 @@
     "win_pct": 51.6
    },
    "early_last_at": "2026-12-08T08:39:02+10:00"
-  }
- ],
- "upcoming": [
+  },
   {
    "game_id": "0022601213",
    "tip_aest": "2026-12-08T10:30:00+10:00",
    "away": "CHA",
    "home": "TOR",
    "round": "Regular season",
-   "model": null,
-   "pick": null,
-   "win_pct": null,
-   "early_team": {
+   "model": "pregame-v2",
+   "pick": "TOR",
+   "win_pct": 69.5,
+   "margin": 7.3,
+   "locked_at_aest": "2026-12-08T09:24:13+10:00",
+   "minutes_before_tip": 66,
+   "commit": "48015fba019c1095ab90cf7565e06990e86c1a6c",
+   "receipt": "2026-12-07T232419Z.json",
+   "pushed_at_utc": "2026-12-07T23:24:15Z",
+   "final_away": null,
+   "final_home": null,
+   "result": "pending",
+   "margin_error": null,
+   "market_side": "TOR",
+   "crowd_lean": null,
+   "shadow": {
+    "model": "pregame-v4x",
+    "pick": "TOR",
+    "win_pct": 57.5,
+    "margin": 1.2,
+    "label": "pregame-v4x · shadow · PP-0031"
+   },
+   "with_without": [
+    {
+     "team": "CHA",
+     "player": "Moussa Diabaté",
+     "with_pct": 42.5,
+     "without_pct": 41.4,
+     "margin_with": -1.2,
+     "margin_without": -2.9
+    },
+    {
+     "team": "TOR",
+     "player": "Jakob Poeltl",
+     "with_pct": 57.5,
+     "without_pct": 54.4,
+     "margin_with": 1.2,
+     "margin_without": 0.5
+    }
+   ],
+   "shadow_status": "sidecar",
+   "shadow_backcalc": null,
+   "early_team_last": {
     "model": "pregame-v2",
     "pick": "TOR",
     "win_pct": 69.5,
     "margin": 7.3
    },
-   "early_star": {
+   "early_star_last": {
     "pick": "TOR",
     "win_pct": 57.5
    },
-   "early_at": "2026-12-08T09:09:00+10:00",
-   "early_label": "early, assumes the current injury report holds until tip"
-  },
+   "early_last_at": "2026-12-08T09:09:00+10:00"
+  }
+ ],
+ "upcoming": [
   {
    "game_id": "0022601214",
    "tip_aest": "2026-12-08T11:00:00+10:00",
@@ -655,7 +693,7 @@
     "pick": "CHI",
     "win_pct": 51.5
    },
-   "early_at": "2026-12-08T09:09:00+10:00",
+   "early_at": "2026-12-08T09:25:50+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -677,7 +715,7 @@
     "pick": "GSW",
     "win_pct": 60.0
    },
-   "early_at": "2026-12-08T09:09:00+10:00",
+   "early_at": "2026-12-08T09:25:50+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -699,7 +737,7 @@
     "pick": "BOS",
     "win_pct": 72.5
    },
-   "early_at": "2026-12-08T09:09:00+10:00",
+   "early_at": "2026-12-08T09:25:50+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -712,16 +750,16 @@
    "pick": null,
    "win_pct": null,
    "early_team": {
-    "model": "pregame-v1",
+    "model": "pregame-v2",
     "pick": "SAS",
-    "win_pct": 68.9,
-    "margin": 4.7
+    "win_pct": 69.4,
+    "margin": 6.9
    },
    "early_star": {
     "pick": "SAS",
-    "win_pct": 74.5
+    "win_pct": 75.9
    },
-   "early_at": "2026-12-08T09:09:00+10:00",
+   "early_at": "2026-12-08T09:25:50+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   }
  ]
