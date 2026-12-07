@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T08:39:04+10:00",
+ "updated_at": "2026-12-08T08:56:00+10:00",
  "label": "Rehearsal",
  "record": {
   "scored": 10,
@@ -551,31 +551,69 @@
     "win_pct": 83.6
    },
    "early_last_at": "2026-12-07T10:38:58+10:00"
-  }
- ],
- "upcoming": [
+  },
   {
    "game_id": "0022601212",
    "tip_aest": "2026-12-08T10:00:00+10:00",
    "away": "MIA",
    "home": "IND",
    "round": "Regular season",
-   "model": null,
-   "pick": null,
-   "win_pct": null,
-   "early_team": {
+   "model": "pregame-v2",
+   "pick": "MIA",
+   "win_pct": 60.0,
+   "margin": 1.8,
+   "locked_at_aest": "2026-12-08T08:54:14+10:00",
+   "minutes_before_tip": 66,
+   "commit": "20fb62140f2691d6e3ba0188f6edb7bd876f5a14",
+   "receipt": "2026-12-07T225419Z.json",
+   "pushed_at_utc": "2026-12-07T22:54:16Z",
+   "final_away": null,
+   "final_home": null,
+   "result": "pending",
+   "margin_error": null,
+   "market_side": "MIA",
+   "crowd_lean": null,
+   "shadow": {
+    "model": "pregame-v4x",
+    "pick": "MIA",
+    "win_pct": 51.6,
+    "margin": -2.1,
+    "label": "pregame-v4x · shadow · PP-0031"
+   },
+   "with_without": [
+    {
+     "team": "MIA",
+     "player": "Giannis Antetokounmpo",
+     "with_pct": 51.6,
+     "without_pct": 50.2,
+     "margin_with": -2.1,
+     "margin_without": -2.1
+    },
+    {
+     "team": "IND",
+     "player": "Pascal Siakam",
+     "with_pct": 48.4,
+     "without_pct": 39.8,
+     "margin_with": 2.1,
+     "margin_without": -2.0
+    }
+   ],
+   "shadow_status": "sidecar",
+   "shadow_backcalc": null,
+   "early_team_last": {
     "model": "pregame-v2",
     "pick": "MIA",
     "win_pct": 60.0,
     "margin": 1.8
    },
-   "early_star": {
+   "early_star_last": {
     "pick": "MIA",
     "win_pct": 51.6
    },
-   "early_at": "2026-12-08T08:39:02+10:00",
-   "early_label": "early, assumes the current injury report holds until tip"
-  },
+   "early_last_at": "2026-12-08T08:39:02+10:00"
+  }
+ ],
+ "upcoming": [
   {
    "game_id": "0022601213",
    "tip_aest": "2026-12-08T10:30:00+10:00",
@@ -595,7 +633,7 @@
     "pick": "TOR",
     "win_pct": 57.5
    },
-   "early_at": "2026-12-08T08:39:02+10:00",
+   "early_at": "2026-12-08T08:55:53+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -617,7 +655,7 @@
     "pick": "CHI",
     "win_pct": 54.4
    },
-   "early_at": "2026-12-08T08:39:02+10:00",
+   "early_at": "2026-12-08T08:55:53+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -639,7 +677,7 @@
     "pick": "GSW",
     "win_pct": 60.0
    },
-   "early_at": "2026-12-08T08:39:02+10:00",
+   "early_at": "2026-12-08T08:55:53+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -661,7 +699,7 @@
     "pick": "BOS",
     "win_pct": 72.5
    },
-   "early_at": "2026-12-08T08:39:02+10:00",
+   "early_at": "2026-12-08T08:55:53+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -683,7 +721,7 @@
     "pick": "SAS",
     "win_pct": 74.1
    },
-   "early_at": "2026-12-08T08:39:02+10:00",
+   "early_at": "2026-12-08T08:55:53+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   }
  ]
