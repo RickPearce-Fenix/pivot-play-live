@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T09:39:04+10:00",
+ "updated_at": "2026-12-08T09:55:59+10:00",
  "label": "Rehearsal",
  "record": {
   "scored": 10,
@@ -671,30 +671,66 @@
     "win_pct": 57.5
    },
    "early_last_at": "2026-12-08T09:09:00+10:00"
-  }
- ],
- "upcoming": [
+  },
   {
    "game_id": "0022601214",
    "tip_aest": "2026-12-08T11:00:00+10:00",
    "away": "BKN",
    "home": "CHI",
    "round": "Regular season",
-   "model": null,
-   "pick": null,
-   "win_pct": null,
-   "early_team": {
+   "model": "pregame-v2",
+   "pick": "CHI",
+   "win_pct": 55.4,
+   "margin": 3.2,
+   "locked_at_aest": "2026-12-08T09:54:13+10:00",
+   "minutes_before_tip": 66,
+   "commit": "4f4e59db8b384126b9466b2e84b5e17e905319ae",
+   "receipt": "2026-12-07T235419Z.json",
+   "pushed_at_utc": "2026-12-07T23:54:15Z",
+   "final_away": null,
+   "final_home": null,
+   "result": "pending",
+   "margin_error": null,
+   "market_side": "CHI",
+   "crowd_lean": null,
+   "shadow": {
+    "model": "pregame-v4x",
+    "pick": "CHI",
+    "win_pct": 51.5,
+    "margin": 1.8,
+    "label": "pregame-v4x · shadow · PP-0031"
+   },
+   "with_without": [
+    {
+     "team": "BKN",
+     "player": "Day'Ron Sharpe",
+     "with_pct": 48.5,
+     "without_pct": 37.8,
+     "margin_with": -1.8,
+     "margin_without": -4.7
+    },
+    {
+     "team": "CHI",
+     "player": "Jalen Smith",
+     "with_pct": 51.5,
+     "without_pct": 51.2,
+     "margin_with": 1.8,
+     "margin_without": 0.0
+    }
+   ],
+   "shadow_status": "sidecar",
+   "shadow_backcalc": null,
+   "early_team_last": {
     "model": "pregame-v2",
     "pick": "CHI",
     "win_pct": 55.4,
     "margin": 3.2
    },
-   "early_star": {
+   "early_star_last": {
     "pick": "CHI",
     "win_pct": 51.5
    },
-   "early_at": "2026-12-08T09:39:02+10:00",
-   "early_label": "early, assumes the current injury report holds until tip"
+   "early_last_at": "2026-12-08T09:39:02+10:00"
   },
   {
    "game_id": "0022601215",
@@ -702,22 +738,62 @@
    "away": "GSW",
    "home": "NOP",
    "round": "Regular season",
-   "model": null,
-   "pick": null,
-   "win_pct": null,
-   "early_team": {
+   "model": "pregame-v2",
+   "pick": "GSW",
+   "win_pct": 61.2,
+   "margin": 3.3,
+   "locked_at_aest": "2026-12-08T09:54:13+10:00",
+   "minutes_before_tip": 66,
+   "commit": "4f4e59db8b384126b9466b2e84b5e17e905319ae",
+   "receipt": "2026-12-07T235419Z.json",
+   "pushed_at_utc": "2026-12-07T23:54:15Z",
+   "final_away": null,
+   "final_home": null,
+   "result": "pending",
+   "margin_error": null,
+   "market_side": "GSW",
+   "crowd_lean": null,
+   "shadow": {
+    "model": "pregame-v4x",
+    "pick": "GSW",
+    "win_pct": 60.0,
+    "margin": 2.5,
+    "label": "pregame-v4x · shadow · PP-0031"
+   },
+   "with_without": [
+    {
+     "team": "GSW",
+     "player": "Stephen Curry",
+     "with_pct": 60.0,
+     "without_pct": 57.6,
+     "margin_with": 2.5,
+     "margin_without": 1.6
+    },
+    {
+     "team": "NOP",
+     "player": "Zion Williamson",
+     "with_pct": 40.0,
+     "without_pct": 24.7,
+     "margin_with": -2.5,
+     "margin_without": -8.2
+    }
+   ],
+   "shadow_status": "sidecar",
+   "shadow_backcalc": null,
+   "early_team_last": {
     "model": "pregame-v2",
     "pick": "GSW",
     "win_pct": 61.2,
     "margin": 3.3
    },
-   "early_star": {
+   "early_star_last": {
     "pick": "GSW",
     "win_pct": 60.0
    },
-   "early_at": "2026-12-08T09:39:02+10:00",
-   "early_label": "early, assumes the current injury report holds until tip"
-  },
+   "early_last_at": "2026-12-08T09:39:02+10:00"
+  }
+ ],
+ "upcoming": [
   {
    "game_id": "0022601229",
    "tip_aest": "2026-12-09T10:00:00+10:00",
@@ -737,7 +813,7 @@
     "pick": "BOS",
     "win_pct": 72.5
    },
-   "early_at": "2026-12-08T09:39:02+10:00",
+   "early_at": "2026-12-08T09:55:52+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -759,7 +835,7 @@
     "pick": "SAS",
     "win_pct": 75.9
    },
-   "early_at": "2026-12-08T09:39:02+10:00",
+   "early_at": "2026-12-08T09:55:52+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   }
  ]
