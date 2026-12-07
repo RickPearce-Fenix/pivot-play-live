@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T14:54:05+10:00",
+ "updated_at": "2026-12-07T15:09:05+10:00",
  "label": "Rehearsal",
  "record": {
   "scored": 10,
@@ -531,7 +531,7 @@
     "pick": "MIA",
     "win_pct": 57.1
    },
-   "early_at": "2026-12-07T14:54:03+10:00",
+   "early_at": "2026-12-07T15:09:03+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -553,7 +553,7 @@
     "pick": "TOR",
     "win_pct": 58.2
    },
-   "early_at": "2026-12-07T14:54:03+10:00",
+   "early_at": "2026-12-07T15:09:03+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -575,7 +575,7 @@
     "pick": "CHI",
     "win_pct": 55.5
    },
-   "early_at": "2026-12-07T14:54:03+10:00",
+   "early_at": "2026-12-07T15:09:03+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -597,7 +597,7 @@
     "pick": "GSW",
     "win_pct": 60.0
    },
-   "early_at": "2026-12-07T14:54:03+10:00",
+   "early_at": "2026-12-07T15:09:03+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -619,7 +619,7 @@
     "pick": "BOS",
     "win_pct": 72.8
    },
-   "early_at": "2026-12-07T14:54:03+10:00",
+   "early_at": "2026-12-07T15:09:03+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -641,7 +641,7 @@
     "pick": "SAS",
     "win_pct": 74.1
    },
-   "early_at": "2026-12-07T14:54:03+10:00",
+   "early_at": "2026-12-07T15:09:03+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   }
  ]
