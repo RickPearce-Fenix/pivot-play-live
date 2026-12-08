@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-08T13:09:38+10:00",
+ "updated_at": "2026-12-08T13:26:06+10:00",
  "label": "Rehearsal",
  "record": {
-  "scored": 11,
-  "hits": 5,
-  "misses": 6,
-  "avg_margin_error": 11.36,
-  "market_wins": 7,
-  "market_losses": 4
+  "scored": 13,
+  "hits": 6,
+  "misses": 7,
+  "avg_margin_error": 12.04,
+  "market_wins": 8,
+  "market_losses": 5
  },
  "calls": [
   {
@@ -627,10 +627,10 @@
    "commit": "48015fba019c1095ab90cf7565e06990e86c1a6c",
    "receipt": "2026-12-07T232419Z.json",
    "pushed_at_utc": "2026-12-07T23:24:15Z",
-   "final_away": null,
-   "final_home": null,
-   "result": "pending",
-   "margin_error": null,
+   "final_away": 111,
+   "final_home": 117,
+   "result": "hit",
+   "margin_error": 1.31,
    "market_side": "TOR",
    "crowd_lean": null,
    "shadow": {
@@ -687,10 +687,10 @@
    "commit": "4f4e59db8b384126b9466b2e84b5e17e905319ae",
    "receipt": "2026-12-07T235419Z.json",
    "pushed_at_utc": "2026-12-07T23:54:15Z",
-   "final_away": null,
-   "final_home": null,
-   "result": "pending",
-   "margin_error": null,
+   "final_away": 118,
+   "final_home": 91,
+   "result": "miss",
+   "margin_error": 30.21,
    "market_side": "CHI",
    "crowd_lean": null,
    "shadow": {
@@ -813,7 +813,7 @@
     "pick": "BOS",
     "win_pct": 72.5
    },
-   "early_at": "2026-12-08T13:09:35+10:00",
+   "early_at": "2026-12-08T13:26:01+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -835,7 +835,7 @@
     "pick": "SAS",
     "win_pct": 75.9
    },
-   "early_at": "2026-12-08T13:09:35+10:00",
+   "early_at": "2026-12-08T13:26:01+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   }
  ]
