@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T09:54:04+10:00",
+ "updated_at": "2026-12-09T10:09:43+10:00",
  "label": "Rehearsal",
  "record": {
   "scored": 14,
@@ -873,7 +873,7 @@
     "pick": "SAS",
     "win_pct": 77.3
    },
-   "early_at": "2026-12-09T09:54:01+10:00",
+   "early_at": "2026-12-09T10:09:40+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -885,10 +885,18 @@
    "model": null,
    "pick": null,
    "win_pct": null,
-   "early_team": null,
-   "early_star": null,
-   "early_at": null,
-   "early_label": null
+   "early_team": {
+    "model": "pregame-v1",
+    "pick": "NYK",
+    "win_pct": 71.3,
+    "margin": 6.8
+   },
+   "early_star": {
+    "pick": "NYK",
+    "win_pct": 58.5
+   },
+   "early_at": "2026-12-09T10:09:40+10:00",
+   "early_label": "early, assumes the current injury report holds until tip"
   },
   {
    "game_id": "0022601217",
@@ -899,10 +907,18 @@
    "model": null,
    "pick": null,
    "win_pct": null,
-   "early_team": null,
-   "early_star": null,
-   "early_at": null,
-   "early_label": null
+   "early_team": {
+    "model": "pregame-v1",
+    "pick": "ORL",
+    "win_pct": 66.8,
+    "margin": 6.7
+   },
+   "early_star": {
+    "pick": "ORL",
+    "win_pct": 82.9
+   },
+   "early_at": "2026-12-09T10:09:40+10:00",
+   "early_label": "early, assumes the current injury report holds until tip"
   },
   {
    "game_id": "0022601218",
@@ -913,10 +929,18 @@
    "model": null,
    "pick": null,
    "win_pct": null,
-   "early_team": null,
-   "early_star": null,
-   "early_at": null,
-   "early_label": null
+   "early_team": {
+    "model": "pregame-v1",
+    "pick": "IND",
+    "win_pct": 57.6,
+    "margin": 2.2
+   },
+   "early_star": {
+    "pick": "IND",
+    "win_pct": 56.1
+   },
+   "early_at": "2026-12-09T10:09:40+10:00",
+   "early_label": "early, assumes the current injury report holds until tip"
   },
   {
    "game_id": "0022601227",
@@ -927,10 +951,18 @@
    "model": null,
    "pick": null,
    "win_pct": null,
-   "early_team": null,
-   "early_star": null,
-   "early_at": null,
-   "early_label": null
+   "early_team": {
+    "model": "pregame-v1",
+    "pick": "DET",
+    "win_pct": 55.6,
+    "margin": 0.1
+   },
+   "early_star": {
+    "pick": "PHI",
+    "win_pct": 55.9
+   },
+   "early_at": "2026-12-09T10:09:40+10:00",
+   "early_label": "early, assumes the current injury report holds until tip"
   },
   {
    "game_id": "0022601219",
