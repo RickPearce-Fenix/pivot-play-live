@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T14:54:43+10:00",
+ "updated_at": "2026-12-11T15:09:43+10:00",
  "label": "Rehearsal",
  "record": {
   "scored": 25,
@@ -1891,7 +1891,7 @@
     "pick": "BOS",
     "win_pct": 65.8
    },
-   "early_at": "2026-12-11T14:54:39+10:00",
+   "early_at": "2026-12-11T15:09:39+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -1913,7 +1913,7 @@
     "pick": "MEM",
     "win_pct": 73.5
    },
-   "early_at": "2026-12-11T14:54:39+10:00",
+   "early_at": "2026-12-11T15:09:39+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -1935,7 +1935,7 @@
     "pick": "WAS",
     "win_pct": 52.0
    },
-   "early_at": "2026-12-11T14:54:39+10:00",
+   "early_at": "2026-12-11T15:09:39+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -1957,7 +1957,7 @@
     "pick": "PHI",
     "win_pct": 52.8
    },
-   "early_at": "2026-12-11T14:54:39+10:00",
+   "early_at": "2026-12-11T15:09:39+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -1971,15 +1971,15 @@
    "win_pct": null,
    "early_team": {
     "model": "pregame-v1.1",
-    "pick": "CLE",
-    "win_pct": 53.1,
-    "margin": 0.3
+    "pick": "GSW",
+    "win_pct": 50.7,
+    "margin": 0.6
    },
    "early_star": {
     "pick": "CLE",
-    "win_pct": 54.3
+    "win_pct": 53.9
    },
-   "early_at": "2026-12-11T14:54:39+10:00",
+   "early_at": "2026-12-11T15:09:39+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -2001,7 +2001,7 @@
     "pick": "MIA",
     "win_pct": 57.0
    },
-   "early_at": "2026-12-11T14:54:39+10:00",
+   "early_at": "2026-12-11T15:09:39+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -2016,14 +2016,14 @@
    "early_team": {
     "model": "pregame-v1.1",
     "pick": "MIN",
-    "win_pct": 60.0,
-    "margin": 2.1
+    "win_pct": 61.9,
+    "margin": 3.2
    },
    "early_star": {
     "pick": "PHX",
-    "win_pct": 53.2
+    "win_pct": 51.1
    },
-   "early_at": "2026-12-11T14:54:39+10:00",
+   "early_at": "2026-12-11T15:09:39+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -2038,14 +2038,14 @@
    "early_team": {
     "model": "pregame-v1.1",
     "pick": "DEN",
-    "win_pct": 54.5,
-    "margin": 1.9
+    "win_pct": 64.9,
+    "margin": 4.5
    },
    "early_star": {
     "pick": "DEN",
-    "win_pct": 71.5
+    "win_pct": 73.8
    },
-   "early_at": "2026-12-11T14:54:39+10:00",
+   "early_at": "2026-12-11T15:09:39+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -2067,8 +2067,92 @@
     "pick": "POR",
     "win_pct": 61.1
    },
-   "early_at": "2026-12-11T14:54:39+10:00",
+   "early_at": "2026-12-11T15:09:39+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
+  },
+  {
+   "game_id": "0022600349",
+   "tip_aest": "2026-12-14T06:00:00+10:00",
+   "away": "BOS",
+   "home": "BKN",
+   "round": null,
+   "model": null,
+   "pick": null,
+   "win_pct": null,
+   "early_team": null,
+   "early_star": null,
+   "early_at": null,
+   "early_label": null
+  },
+  {
+   "game_id": "0022600350",
+   "tip_aest": "2026-12-14T06:30:00+10:00",
+   "away": "TOR",
+   "home": "OKC",
+   "round": null,
+   "model": null,
+   "pick": null,
+   "win_pct": null,
+   "early_team": null,
+   "early_star": null,
+   "early_at": null,
+   "early_label": null
+  },
+  {
+   "game_id": "0022600351",
+   "tip_aest": "2026-12-14T08:00:00+10:00",
+   "away": "DET",
+   "home": "IND",
+   "round": null,
+   "model": null,
+   "pick": null,
+   "win_pct": null,
+   "early_team": null,
+   "early_star": null,
+   "early_at": null,
+   "early_label": null
+  },
+  {
+   "game_id": "0022600352",
+   "tip_aest": "2026-12-14T09:00:00+10:00",
+   "away": "HOU",
+   "home": "CHI",
+   "round": null,
+   "model": null,
+   "pick": null,
+   "win_pct": null,
+   "early_team": null,
+   "early_star": null,
+   "early_at": null,
+   "early_label": null
+  },
+  {
+   "game_id": "0022600353",
+   "tip_aest": "2026-12-14T10:00:00+10:00",
+   "away": "LAC",
+   "home": "SAS",
+   "round": null,
+   "model": null,
+   "pick": null,
+   "win_pct": null,
+   "early_team": null,
+   "early_star": null,
+   "early_at": null,
+   "early_label": null
+  },
+  {
+   "game_id": "0022600354",
+   "tip_aest": "2026-12-14T12:00:00+10:00",
+   "away": "NOP",
+   "home": "SAC",
+   "round": null,
+   "model": null,
+   "pick": null,
+   "win_pct": null,
+   "early_team": null,
+   "early_star": null,
+   "early_at": null,
+   "early_label": null
   }
  ]
 }
