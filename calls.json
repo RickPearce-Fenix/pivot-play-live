@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T09:12:08+10:00",
+ "updated_at": "2026-12-17T09:25:45+10:00",
  "label": "Rehearsal",
  "record": {
   "scored": 55,
@@ -4039,30 +4039,76 @@
     "win_pct": 75.8
    },
    "early_last_at": "2026-12-16T20:09:06+10:00"
-  }
- ],
- "upcoming": [
+  },
   {
    "game_id": "0022600373",
    "tip_aest": "2026-12-17T10:30:00+10:00",
    "away": "DAL",
    "home": "BKN",
    "round": null,
-   "model": null,
-   "pick": null,
-   "win_pct": null,
-   "early_team": {
+   "model": "pregame-v2.1",
+   "pick": "DAL",
+   "win_pct": 58.3,
+   "margin": 2.9,
+   "locked_at_aest": "2026-12-17T09:23:42+10:00",
+   "minutes_before_tip": 66,
+   "commit": "98134412cb2621cc7f572bebcc96e0b968be66fd",
+   "receipt": "2026-12-16T232350Z.json",
+   "pushed_at_utc": "2026-12-16T23:23:43Z",
+   "final_away": null,
+   "final_home": null,
+   "result": "pending",
+   "margin_error": null,
+   "market_side": null,
+   "crowd_lean": null,
+   "shadow": {
+    "model": "pregame-v4x.2",
+    "pick": "DAL",
+    "win_pct": 58.1,
+    "margin": 2.9,
+    "label": "pregame-v4x.2 · shadow · PP-0045"
+   },
+   "with_without": [
+    {
+     "team": "DAL",
+     "player": "Kyrie Irving",
+     "with_pct": 58.1,
+     "without_pct": 48.3,
+     "margin_with": 2.9,
+     "margin_without": -0.1
+    },
+    {
+     "team": "BKN",
+     "player": "Day'Ron Sharpe",
+     "with_pct": 41.9,
+     "without_pct": 26.1,
+     "margin_with": -2.9,
+     "margin_without": -7.3
+    }
+   ],
+   "shadow_status": "sidecar",
+   "shadow_all": {
+    "model": "pregame-v4x-all.2",
+    "pick": "DAL",
+    "win_pct": 60.9,
+    "margin": 2.7,
+    "label": "Helios model · untested live, not counted",
+    "fit_through": "2026-12-06"
+   },
+   "shadow_all_status": "sidecar",
+   "bundle": "fix1",
+   "shadow_backcalc": null,
+   "early_team_last": {
     "model": "pregame-v2.1",
     "pick": "DAL",
     "win_pct": 58.3,
     "margin": 2.9
    },
-   "early_star": {
+   "early_star_last": {
     "pick": "DAL",
     "win_pct": 58.1
    },
-   "early_at": "2026-12-17T09:11:51+10:00",
-   "early_label": "early, assumes the current injury report holds until tip"
+   "early_last_at": "2026-12-17T09:11:51+10:00"
   },
   {
    "game_id": "0022600374",
@@ -4070,22 +4116,72 @@
    "away": "SAS",
    "home": "TOR",
    "round": null,
-   "model": null,
-   "pick": null,
-   "win_pct": null,
-   "early_team": {
+   "model": "pregame-v2.1",
+   "pick": "SAS",
+   "win_pct": 58.7,
+   "margin": 0.4,
+   "locked_at_aest": "2026-12-17T09:23:42+10:00",
+   "minutes_before_tip": 66,
+   "commit": "98134412cb2621cc7f572bebcc96e0b968be66fd",
+   "receipt": "2026-12-16T232350Z.json",
+   "pushed_at_utc": "2026-12-16T23:23:43Z",
+   "final_away": null,
+   "final_home": null,
+   "result": "pending",
+   "margin_error": null,
+   "market_side": null,
+   "crowd_lean": null,
+   "shadow": {
+    "model": "pregame-v4x.2",
+    "pick": "TOR",
+    "win_pct": 59.6,
+    "margin": 2.0,
+    "label": "pregame-v4x.2 · shadow · PP-0045"
+   },
+   "with_without": [
+    {
+     "team": "SAS",
+     "player": "Victor Wembanyama",
+     "with_pct": 54.6,
+     "without_pct": 40.1,
+     "margin_with": 2.1,
+     "margin_without": -2.5
+    },
+    {
+     "team": "TOR",
+     "player": "Immanuel Quickley",
+     "with_pct": 59.6,
+     "without_pct": 45.7,
+     "margin_with": 2.0,
+     "margin_without": -0.7
+    }
+   ],
+   "shadow_status": "sidecar",
+   "shadow_all": {
+    "model": "pregame-v4x-all.2",
+    "pick": "TOR",
+    "win_pct": 57.3,
+    "margin": 0.7,
+    "label": "Helios model · untested live, not counted",
+    "fit_through": "2026-12-06"
+   },
+   "shadow_all_status": "sidecar",
+   "bundle": "fix1",
+   "shadow_backcalc": null,
+   "early_team_last": {
     "model": "pregame-v2.1",
     "pick": "SAS",
     "win_pct": 58.7,
     "margin": 0.4
    },
-   "early_star": {
+   "early_star_last": {
     "pick": "TOR",
     "win_pct": 59.6
    },
-   "early_at": "2026-12-17T09:11:51+10:00",
-   "early_label": "early, assumes the current injury report holds until tip"
-  },
+   "early_last_at": "2026-12-17T09:11:51+10:00"
+  }
+ ],
+ "upcoming": [
   {
    "game_id": "0022600375",
    "tip_aest": "2026-12-17T11:00:00+10:00",
@@ -4105,7 +4201,7 @@
     "pick": "CHI",
     "win_pct": 51.8
    },
-   "early_at": "2026-12-17T09:11:51+10:00",
+   "early_at": "2026-12-17T09:25:29+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -4127,7 +4223,7 @@
     "pick": "MEM",
     "win_pct": 51.0
    },
-   "early_at": "2026-12-17T09:11:51+10:00",
+   "early_at": "2026-12-17T09:25:29+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -4149,7 +4245,7 @@
     "pick": "NYK",
     "win_pct": 64.6
    },
-   "early_at": "2026-12-17T09:11:51+10:00",
+   "early_at": "2026-12-17T09:25:29+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -4171,7 +4267,7 @@
     "pick": "OKC",
     "win_pct": 89.3
    },
-   "early_at": "2026-12-17T09:11:51+10:00",
+   "early_at": "2026-12-17T09:25:29+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -4193,7 +4289,7 @@
     "pick": "HOU",
     "win_pct": 76.8
    },
-   "early_at": "2026-12-17T09:11:51+10:00",
+   "early_at": "2026-12-17T09:25:29+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -4215,7 +4311,7 @@
     "pick": "MIN",
     "win_pct": 67.3
    },
-   "early_at": "2026-12-17T09:11:51+10:00",
+   "early_at": "2026-12-17T09:25:29+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -4237,7 +4333,7 @@
     "pick": "PHI",
     "win_pct": 63.3
    },
-   "early_at": "2026-12-17T09:11:51+10:00",
+   "early_at": "2026-12-17T09:25:29+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -4259,7 +4355,7 @@
     "pick": "IND",
     "win_pct": 53.9
    },
-   "early_at": "2026-12-17T09:11:51+10:00",
+   "early_at": "2026-12-17T09:25:29+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -4281,7 +4377,7 @@
     "pick": "DEN",
     "win_pct": 64.6
    },
-   "early_at": "2026-12-17T09:11:51+10:00",
+   "early_at": "2026-12-17T09:25:29+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
