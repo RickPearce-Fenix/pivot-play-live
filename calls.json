@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T10:10:08+10:00",
+ "updated_at": "2026-12-17T10:26:12+10:00",
  "label": "Rehearsal",
  "record": {
   "scored": 55,
@@ -4459,31 +4459,79 @@
     "win_pct": 51.8
    },
    "early_last_at": "2026-12-17T09:39:43+10:00"
-  }
- ],
- "upcoming": [
+  },
   {
    "game_id": "0022600379",
    "tip_aest": "2026-12-17T11:30:00+10:00",
    "away": "MIL",
    "home": "HOU",
    "round": null,
-   "model": null,
-   "pick": null,
-   "win_pct": null,
-   "early_team": {
+   "model": "pregame-v2.1",
+   "pick": "HOU",
+   "win_pct": 83.0,
+   "margin": 12.4,
+   "locked_at_aest": "2026-12-17T10:24:15+10:00",
+   "minutes_before_tip": 66,
+   "commit": "b137c00f835e456ad9b50c3194746c8f50a8b502",
+   "receipt": "2026-12-17T002424Z.json",
+   "pushed_at_utc": "2026-12-17T00:24:16Z",
+   "final_away": null,
+   "final_home": null,
+   "result": "pending",
+   "margin_error": null,
+   "market_side": null,
+   "crowd_lean": null,
+   "shadow": {
+    "model": "pregame-v4x.2",
+    "pick": "HOU",
+    "win_pct": 76.8,
+    "margin": 11.6,
+    "label": "pregame-v4x.2 · shadow · PP-0045"
+   },
+   "with_without": [
+    {
+     "team": "MIL",
+     "player": "Ryan Rollins",
+     "with_pct": 23.2,
+     "without_pct": 15.6,
+     "margin_with": -11.6,
+     "margin_without": -13.7
+    },
+    {
+     "team": "HOU",
+     "player": "Steven Adams",
+     "with_pct": 76.8,
+     "without_pct": 70.6,
+     "margin_with": 11.6,
+     "margin_without": 8.6
+    }
+   ],
+   "shadow_status": "sidecar",
+   "shadow_all": {
+    "model": "pregame-v4x-all.2",
+    "pick": "HOU",
+    "win_pct": 84.8,
+    "margin": 14.2,
+    "label": "Helios model · untested live, not counted",
+    "fit_through": "2026-12-06"
+   },
+   "shadow_all_status": "sidecar",
+   "bundle": "fix1",
+   "shadow_backcalc": null,
+   "early_team_last": {
     "model": "pregame-v2.1",
     "pick": "HOU",
     "win_pct": 83.0,
     "margin": 12.4
    },
-   "early_star": {
+   "early_star_last": {
     "pick": "HOU",
     "win_pct": 76.8
    },
-   "early_at": "2026-12-17T10:09:56+10:00",
-   "early_label": "early, assumes the current injury report holds until tip"
-  },
+   "early_last_at": "2026-12-17T10:09:56+10:00"
+  }
+ ],
+ "upcoming": [
   {
    "game_id": "0022600380",
    "tip_aest": "2026-12-17T12:30:00+10:00",
@@ -4503,7 +4551,7 @@
     "pick": "MIN",
     "win_pct": 67.3
    },
-   "early_at": "2026-12-17T10:09:56+10:00",
+   "early_at": "2026-12-17T10:25:56+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -4525,7 +4573,7 @@
     "pick": "PHI",
     "win_pct": 63.3
    },
-   "early_at": "2026-12-17T10:09:56+10:00",
+   "early_at": "2026-12-17T10:25:56+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -4547,7 +4595,7 @@
     "pick": "IND",
     "win_pct": 53.9
    },
-   "early_at": "2026-12-17T10:09:56+10:00",
+   "early_at": "2026-12-17T10:25:56+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -4569,7 +4617,7 @@
     "pick": "DEN",
     "win_pct": 66.0
    },
-   "early_at": "2026-12-17T10:09:56+10:00",
+   "early_at": "2026-12-17T10:25:56+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -4591,7 +4639,7 @@
     "pick": "OKC",
     "win_pct": 59.1
    },
-   "early_at": "2026-12-17T10:09:56+10:00",
+   "early_at": "2026-12-17T10:25:56+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -4613,7 +4661,7 @@
     "pick": "NYK",
     "win_pct": 72.1
    },
-   "early_at": "2026-12-17T10:09:56+10:00",
+   "early_at": "2026-12-17T10:25:56+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
@@ -4635,7 +4683,7 @@
     "pick": "TOR",
     "win_pct": 61.7
    },
-   "early_at": "2026-12-17T10:09:56+10:00",
+   "early_at": "2026-12-17T10:25:56+10:00",
    "early_label": "early, assumes the current injury report holds until tip"
   },
   {
